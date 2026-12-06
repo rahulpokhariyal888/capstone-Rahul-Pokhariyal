@@ -1,6 +1,6 @@
 # Crave — Food Delivery Website
 
-**Capstone Project | Web Dev I Lab Assignment 5**  
+**Capstone Project **  
 **Student:** Rahul Pokhariyal
 
 ## Theme
